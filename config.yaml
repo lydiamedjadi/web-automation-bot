@@ -1,0 +1,17 @@
+# Configuration du bot de scraping
+# Modifie ce fichier pour adapter le bot a d'autres sites
+
+# URL par defaut a scraper si rien n'est passe en argument
+url_par_defaut: https://news.ycombinator.com
+
+# Nombre d'articles a afficher dans le resume
+top_n: 5
+
+# Timeout en millisecondes pour le chargement de la page
+timeout_ms: 15000
+
+# Mode headless (true = navigateur invisible, false = on voit le navigateur)
+headless: true
+
+# Dossier ou sauvegarder les CSV
+dossier_sortie: ./resultats
